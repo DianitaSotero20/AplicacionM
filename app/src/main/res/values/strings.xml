@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EventSpace</string>
+    <string name="home">Inicio</string>
+    <string name="salons">Salones</string>
+    <!-- Login -->
+    <string name="login_title">INICIO DE SESIÓN</string>
+    <string name="email_hint">Correo electrónico</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="login_button">Iniciar Sesión</string>
+    <string name="no_account">¿No tienes cuenta? Regístrate</string>
+
+    <!-- Register -->
+    <string name="register_title">REGISTRO</string>
+    <string name="name_hint">Nombre completo</string>
+    <string name="phone_hint">Teléfono</string>
+    <string name="register_button">Registrarse</string>
+    <string name="user_type_hint">Tipo de usuario</string>
+    <string name="have_account">¿Ya tienes cuenta? Inicia sesión</string>
+
+    <!-- Home -->
+    <string name="search_salons">Buscar</string>
+    <string name="filter">Filtrar</string>
+
+    <!-- Salon Detail -->
+    <string name="salon_image">Imagen del salón</string>
+    <string name="capacity">Capacidad</string>
+    <string name="location">Ubicación</string>
+    <string name="packages">Paquetes</string>
+    <string name="location_map">Ubicación</string>
+    <string name="reserve_salon">Ver Disponibilidad</string>
+
+    <!-- Calendar -->
+    <string name="calendar_title">Calendario de salones</string>
+    <string name="available">Días Disponibles</string>
+    <string name="occupied">Días Ocupados</string>
+    <string name="send_request">Enviar Solicitud</string>
+
+    <!-- Booking Form -->
+    <string name="select_date">Selecciona fecha</string>
+    <string name="event_type">Tipo de evento</string>
+    <string name="number_guests">Número de invitados</string>
+    <string name="start_time">Hora de inicio</string>
+    <string name="end_time">Hora de fin</string>
+    <string name="package_label">Paquete deseado</string>
+    <string name="additional_services">Servicios adicionales</string>
+    <string name="confirm_booking">Confirmar Reserva</string>
+
+    <!-- My Bookings -->
+    <string name="my_bookings">Mis Solicitudes</string>
+    <string name="view_details">Ver Detalles</string>
+    <string name="cancel">Cancelar</string>
+
+    <!-- Booking Detail -->
+    <string name="booking_detail">Detalle de Solicitud</string>
+    <string name="salon">Salón</string>
+    <string name="date">Fecha</string>
+    <string name="services_included">Incluye:</string>
+    <string name="confirm">Confirmar</string>
+
+    <!-- Profile -->
+    <string name="profile">Perfil</string>
+    <string name="logout">Cerrar Sesión</string>
+    <string name="packages_title">Paquetes\n</string>
+</resources>

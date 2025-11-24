@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F4F8"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="@android:color/white"
+        android:elevation="2dp">
+
+        <TextView
+            android:id="@+id/tvFechaSeleccionada"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#111827"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/event_type"
+            android:textSize="12sp"
+            android:textColor="#6B7280"
+            android:layout_marginBottom="4dp" />
+
+        <Spinner
+            android:id="@+id/spTipoEvento"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="16dp"
+            android:background="@android:drawable/btn_dropdown" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/number_guests"
+            android:textSize="12sp"
+            android:textColor="#6B7280"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etNumeroInvitados"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="@string/number_guests"
+            android:inputType="number"
+            android:padding="12dp"
+            android:background="@drawable/bg_edittext"
+            android:textColor="#111827"
+            android:textColorHint="#9CA3AF"
+            android:textSize="14sp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/start_time"
+            android:textSize="12sp"
+            android:textColor="#6B7280"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etHoraInicio"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="@string/start_time"
+            android:inputType="none"
+            android:focusable="false"
+            android:padding="12dp"
+            android:background="@drawable/bg_edittext"
+            android:textColor="#111827"
+            android:textColorHint="#9CA3AF"
+            android:textSize="14sp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/end_time"
+            android:textSize="12sp"
+            android:textColor="#6B7280"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etHoraFin"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="@string/end_time"
+            android:inputType="none"
+            android:focusable="false"
+            android:padding="12dp"
+            android:background="@drawable/bg_edittext"
+            android:textColor="#111827"
+            android:textColorHint="#9CA3AF"
+            android:textSize="14sp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/package_label"
+            android:textSize="12sp"
+            android:textColor="#6B7280"
+            android:layout_marginBottom="4dp" />
+
+        <Spinner
+            android:id="@+id/spPaquete"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="16dp"
+            android:background="@android:drawable/btn_dropdown" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/additional_services"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#111827"
+            android:layout_marginBottom="12dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvServicios"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#F9FAFB"
+            android:padding="8dp"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/btnEnviarSolicitud"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="@string/send_request"
+            android:backgroundTint="@color/blue_primary"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            android:textAllCaps="false"
+            android:letterSpacing="0.03" />
+    </LinearLayout>
+</ScrollView>

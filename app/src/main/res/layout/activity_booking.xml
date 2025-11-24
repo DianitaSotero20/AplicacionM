@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F4F8">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:background="#FFFFFF"
+        android:elevation="2dp">
+
+        <!-- Fecha -->
+        <EditText
+            android:id="@+id/etFecha"
+            android:hint="Fecha (YYYY-MM-DD)"
+            android:focusable="false"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="12dp"
+            android:paddingHorizontal="12dp"
+            android:background="@android:drawable/edit_text"
+            android:textColor="#1F2933"
+            android:textColorHint="#9CA3AF"
+            android:textSize="14sp" />
+
+        <!-- Hora inicio -->
+        <EditText
+            android:id="@+id/etHoraInicio"
+            android:hint="Hora inicio (HH:mm)"
+            android:focusable="false"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="12dp"
+            android:paddingHorizontal="12dp"
+            android:background="@android:drawable/edit_text"
+            android:textColor="#1F2933"
+            android:textColorHint="#9CA3AF"
+            android:textSize="14sp" />
+
+        <!-- Hora fin -->
+        <EditText
+            android:id="@+id/etHoraFin"
+            android:hint="Hora fin (HH:mm)"
+            android:focusable="false"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="12dp"
+            android:paddingHorizontal="12dp"
+            android:background="@android:drawable/edit_text"
+            android:textColor="#1F2933"
+            android:textColorHint="#9CA3AF"
+            android:textSize="14sp" />
+
+        <!-- Número de invitados -->
+        <EditText
+            android:id="@+id/etNumeroInvitados"
+            android:hint="Número de invitados"
+            android:inputType="number"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="12dp"
+            android:paddingHorizontal="12dp"
+            android:background="@android:drawable/edit_text"
+            android:textColor="#1F2933"
+            android:textColorHint="#9CA3AF"
+            android:textSize="14sp" />
+
+        <!-- Tipo de evento -->
+        <Spinner
+            android:id="@+id/spTipoEvento"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="12dp"
+            android:background="@android:drawable/btn_dropdown"
+            android:paddingHorizontal="8dp" />
+
+        <!-- Paquete -->
+        <Spinner
+            android:id="@+id/spPaquete"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="12dp"
+            android:background="@android:drawable/btn_dropdown"
+            android:paddingHorizontal="8dp" />
+
+        <!-- Precio total -->
+        <TextView
+            android:id="@+id/tvPrecioTotal"
+            android:text="Precio total: —"
+            android:textStyle="bold"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="8dp"
+            android:paddingBottom="4dp"
+            android:textSize="16sp"
+            android:textColor="#4C1D95"
+            android:gravity="end" />
+
+        <!-- Lista de servicios -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvServicios"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:paddingTop="8dp"
+            android:background="#F9FAFB"
+            android:padding="8dp" />
+
+        <!-- Botón confirmar -->
+        <Button
+            android:id="@+id/btnConfirmarReserva"
+            android:text="Confirmar reserva"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#4C1D95"
+            android:letterSpacing="0.05" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="calendar_day_height">60dp</dimen>
+
+    <!-- Ajusta 16–24dp según tu dispositivo y si usas gestos -->
+    <dimen name="bottom_nav_inset">20dp</dimen>
+
+</resources>

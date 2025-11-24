@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="tipo_evento_array">
+        <item>Boda</item>
+        <item>XV Años</item>
+        <item>Bautizo</item>
+        <item>Cumpleaños</item>
+        <item>Evento Empresarial</item>
+        <item>Otro</item>
+    </string-array>
+
+    <string-array name="paquetes_array">
+        <item>Básico</item>
+        <item>Estándar</item>
+        <item>Premium</item>
+    </string-array>
+</resources>
